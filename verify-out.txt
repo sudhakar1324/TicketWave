@@ -1,0 +1,163 @@
+Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------< com.ticketwave:ticketwave-booking >------------------
+[INFO] Building ticketwave-booking 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- jacoco:0.8.10:prepare-agent (default) @ ticketwave-booking ---
+[INFO] argLine set to -javaagent:C:\\Users\\sudha\\.m2\\repository\\org\\jacoco\\org.jacoco.agent\\0.8.10\\org.jacoco.agent-0.8.10-runtime.jar=destfile=d:\\Java-Course\\GenAI_Java_DEV_L3\\ticketwave-booking\\target\\jacoco.exec,excludes=com/ticketwave/dto/**:com/ticketwave/entity/**:com/ticketwave/enums/**:com/ticketwave/exception/**:com/ticketwave/repository/**:com/ticketwave/config/**:com/ticketwave/controller/**:com/ticketwave/service/AuditLogService.class:com/ticketwave/service/NotificationService.class:com/ticketwave/service/PassengerService.class:com/ticketwave/service/RefundService.class:com/ticketwave/service/ScheduleService.class:com/ticketwave/service/UserService.class:com/ticketwave/security/JwtAuthFilter.class:com/ticketwave/security/UserDetailsServiceImpl.class:com/ticketwave/TicketWaveBookingApplication.class
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ticketwave-booking ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ ticketwave-booking ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ticketwave-booking ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ ticketwave-booking ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- surefire:3.1.2:test (default-test) @ ticketwave-booking ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+[INFO] Running com.ticketwave.controller.AuthControllerTest
+05:49:21.378 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.ticketwave.controller.AuthControllerTest]: AuthControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+05:49:22.010 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.ticketwave.TicketWaveBookingApplication for test class com.ticketwave.controller.AuthControllerTest
+05:49:22.904 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.4)
+
+2026-03-19T05:49:24.727-05:00  INFO 15872 --- [           main] c.t.controller.AuthControllerTest        : Starting AuthControllerTest using Java 21.0.1 with PID 15872 (started by sudha in d:\Java-Course\GenAI_Java_DEV_L3\ticketwave-booking)
+2026-03-19T05:49:24.734-05:00  INFO 15872 --- [           main] c.t.controller.AuthControllerTest        : No active profile set, falling back to 1 default profile: "default"
+WARNING: A Java agent has been loaded dynamically (C:\Users\sudha\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.12\byte-buddy-agent-1.14.12.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-03-19T05:49:33.015-05:00  INFO 15872 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@23ec291e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@1a91d15f, org.springframework.security.web.context.SecurityContextHolderFilter@7bb2b910, org.springframework.security.web.header.HeaderWriterFilter@4825aad0, org.springframework.web.filter.CorsFilter@518d4537, org.springframework.security.web.authentication.logout.LogoutFilter@5cb3c9e6, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@3fc4e667, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@f55ecec, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1a42da0a, org.springframework.security.web.session.SessionManagementFilter@f2e28c7, org.springframework.security.web.access.ExceptionTranslationFilter@5453020f, org.springframework.security.web.access.intercept.AuthorizationFilter@39000894]
+2026-03-19T05:49:33.766-05:00  INFO 15872 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-03-19T05:49:33.767-05:00  INFO 15872 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-03-19T05:49:33.770-05:00  INFO 15872 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-03-19T05:49:33.841-05:00  INFO 15872 --- [           main] c.t.controller.AuthControllerTest        : Started AuthControllerTest in 11.168 seconds (process running for 16.043)
+2026-03-19T05:49:34.790-05:00  INFO 15872 --- [           main] c.ticketwave.controller.AuthController   : Login request for username: testuser
+2026-03-19T05:49:34.993-05:00  INFO 15872 --- [           main] c.ticketwave.controller.AuthController   : Register request for username: testuser
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.52 s -- in com.ticketwave.controller.AuthControllerTest
+[INFO] Running com.ticketwave.controller.BookingControllerTest
+2026-03-19T05:49:35.156-05:00  INFO 15872 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ticketwave.controller.BookingControllerTest]: BookingControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-03-19T05:49:35.181-05:00  INFO 15872 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ticketwave.TicketWaveBookingApplication for test class com.ticketwave.controller.BookingControllerTest
+2026-03-19T05:49:35.194-05:00  INFO 15872 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.4)
+
+2026-03-19T05:49:35.291-05:00  INFO 15872 --- [           main] c.t.controller.BookingControllerTest     : Starting BookingControllerTest using Java 21.0.1 with PID 15872 (started by sudha in d:\Java-Course\GenAI_Java_DEV_L3\ticketwave-booking)
+2026-03-19T05:49:35.297-05:00  INFO 15872 --- [           main] c.t.controller.BookingControllerTest     : No active profile set, falling back to 1 default profile: "default"
+2026-03-19T05:49:36.355-05:00  INFO 15872 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@8d11a2c, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@63838642, org.springframework.security.web.context.SecurityContextHolderFilter@4148a617, org.springframework.security.web.header.HeaderWriterFilter@156aba9a, org.springframework.web.filter.CorsFilter@28bbac99, org.springframework.security.web.authentication.logout.LogoutFilter@321b3440, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6afec4b1, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2a801d1e, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@5d7e9c4d, org.springframework.security.web.session.SessionManagementFilter@3ec457ec, org.springframework.security.web.access.ExceptionTranslationFilter@3a2227e8, org.springframework.security.web.access.intercept.AuthorizationFilter@49e35c6]
+2026-03-19T05:49:36.498-05:00  INFO 15872 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-03-19T05:49:36.501-05:00  INFO 15872 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-03-19T05:49:36.502-05:00  INFO 15872 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-03-19T05:49:36.518-05:00  INFO 15872 --- [           main] c.t.controller.BookingControllerTest     : Started BookingControllerTest in 1.325 seconds (process running for 18.721)
+2026-03-19T05:49:36.705-05:00  INFO 15872 --- [           main] c.t.controller.BookingController         : Cancelling booking 1 by customer1
+2026-03-19T05:49:36.972-05:00  INFO 15872 --- [           main] c.t.controller.BookingController         : Creating booking for user customer1
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.955 s -- in com.ticketwave.controller.BookingControllerTest
+[INFO] Running com.ticketwave.security.JwtUtilTest
+2026-03-19T05:49:37.686-05:00  WARN 15872 --- [           main] com.ticketwave.security.JwtUtil          : JWT validation failed: JWT expired at 2026-03-19T10:49:37Z. Current time: 2026-03-19T10:49:37Z, a difference of 681 milliseconds.  Allowed clock skew: 0 milliseconds.
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.667 s -- in com.ticketwave.security.JwtUtilTest
+[INFO] Running com.ticketwave.service.AuthServiceTest
+2026-03-19T05:49:38.555-05:00  INFO 15872 --- [           main] com.ticketwave.service.AuthService       : User logged in: existinguser
+2026-03-19T05:49:38.586-05:00  INFO 15872 --- [           main] com.ticketwave.service.AuthService       : Registered new user: newuser
+2026-03-19T05:49:38.602-05:00  INFO 15872 --- [           main] com.ticketwave.service.AuthService       : Registered new user: newuser
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.937 s -- in com.ticketwave.service.AuthServiceTest
+[INFO] Running com.ticketwave.service.BookingServiceTest
+2026-03-19T05:49:39.423-05:00  INFO 15872 --- [           main] com.ticketwave.service.BookingService    : Created booking PNR ABC123 for user customer1
+2026-03-19T05:49:39.442-05:00  INFO 15872 --- [           main] com.ticketwave.service.BookingService    : Cancelled booking PNR ABC123
+2026-03-19T05:49:39.450-05:00  INFO 15872 --- [           main] com.ticketwave.service.BookingService    : Confirmed booking PNR ABC123
+[INFO] Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.800 s -- in com.ticketwave.service.BookingServiceTest
+[INFO] Running com.ticketwave.service.PaymentServiceTest
+2026-03-19T05:49:39.655-05:00  INFO 15872 --- [           main] com.ticketwave.service.PaymentService    : Payment 1 recorded for booking PNR XYZ789
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.211 s -- in com.ticketwave.service.PaymentServiceTest
+[INFO] Running com.ticketwave.service.SearchServiceTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.134 s -- in com.ticketwave.service.SearchServiceTest
+[INFO] Running com.ticketwave.service.SeatServiceTest
+2026-03-19T05:49:40.050-05:00  INFO 15872 --- [           main] com.ticketwave.service.SeatService       : Released 1 expired seat holds
+[INFO] Tests run: 12, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.195 s -- in com.ticketwave.service.SeatServiceTest
+[INFO] Running com.ticketwave.TicketWaveBookingApplicationTests
+2026-03-19T05:49:40.061-05:00  INFO 15872 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.ticketwave.TicketWaveBookingApplicationTests]: TicketWaveBookingApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-03-19T05:49:40.107-05:00  INFO 15872 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.ticketwave.TicketWaveBookingApplication for test class com.ticketwave.TicketWaveBookingApplicationTests
+2026-03-19T05:49:40.126-05:00  INFO 15872 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.4)
+
+2026-03-19T05:49:40.189-05:00  INFO 15872 --- [           main] c.t.TicketWaveBookingApplicationTests    : Starting TicketWaveBookingApplicationTests using Java 21.0.1 with PID 15872 (started by sudha in d:\Java-Course\GenAI_Java_DEV_L3\ticketwave-booking)
+2026-03-19T05:49:40.189-05:00  INFO 15872 --- [           main] c.t.TicketWaveBookingApplicationTests    : The following 1 profile is active: "test"
+2026-03-19T05:49:41.535-05:00  INFO 15872 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-19T05:49:41.681-05:00  INFO 15872 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 120 ms. Found 10 JPA repository interfaces.
+2026-03-19T05:49:42.351-05:00  INFO 15872 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-03-19T05:49:42.535-05:00  INFO 15872 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-03-19T05:49:42.640-05:00  INFO 15872 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-03-19T05:49:42.990-05:00  INFO 15872 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-19T05:49:43.098-05:00  INFO 15872 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-03-19T05:49:44.026-05:00  INFO 15872 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=SA
+2026-03-19T05:49:44.030-05:00  INFO 15872 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-03-19T05:49:47.461-05:00  INFO 15872 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-19T05:49:47.687-05:00  INFO 15872 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-19T05:49:48.719-05:00  INFO 15872 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-19T05:49:50.797-05:00  INFO 15872 --- [           main] com.ticketwave.config.DataLoader         : Seeding initial data...
+2026-03-19T05:49:51.516-05:00  INFO 15872 --- [           main] com.ticketwave.config.DataLoader         : Data seeding completed: 5 users, 2 routes, 2 schedules, 20 seats
+2026-03-19T05:49:52.383-05:00  WARN 15872 --- [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-19T05:49:52.624-05:00  INFO 15872 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@67e8fc95, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@ccde54, org.springframework.security.web.context.SecurityContextHolderFilter@6619b627, org.springframework.security.web.header.HeaderWriterFilter@76d61d65, org.springframework.web.filter.CorsFilter@35904327, org.springframework.security.web.authentication.logout.LogoutFilter@2ce97541, com.ticketwave.security.JwtAuthFilter@527bc1b5, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@13e8de7, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@47c59590, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@780bf0d4, org.springframework.security.web.session.SessionManagementFilter@6a65514c, org.springframework.security.web.access.ExceptionTranslationFilter@1d7f57f4, org.springframework.security.web.access.intercept.AuthorizationFilter@32cfe332]
+2026-03-19T05:49:53.021-05:00  INFO 15872 --- [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2026-03-19T05:49:53.137-05:00  INFO 15872 --- [           main] c.t.TicketWaveBookingApplicationTests    : Started TicketWaveBookingApplicationTests in 13.013 seconds (process running for 35.34)
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.10 s -- in com.ticketwave.TicketWaveBookingApplicationTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 53, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jacoco:0.8.10:report (report) @ ticketwave-booking ---
+[INFO] Loading execution data file d:\Java-Course\GenAI_Java_DEV_L3\ticketwave-booking\target\jacoco.exec
+[INFO] Analyzed bundle 'ticketwave-booking' with 7 classes
+[INFO] 
+[INFO] --- jar:3.3.0:jar (default-jar) @ ticketwave-booking ---
+[INFO] 
+[INFO] --- spring-boot:3.2.4:repackage (repackage) @ ticketwave-booking ---
+[INFO] Replacing main artifact d:\Java-Course\GenAI_Java_DEV_L3\ticketwave-booking\target\ticketwave-booking-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to d:\Java-Course\GenAI_Java_DEV_L3\ticketwave-booking\target\ticketwave-booking-1.0.0.jar.original
+[INFO] 
+[INFO] --- jacoco:0.8.10:check (check) @ ticketwave-booking ---
+[INFO] Loading execution data file d:\Java-Course\GenAI_Java_DEV_L3\ticketwave-booking\target\jacoco.exec
+[INFO] Analyzed bundle 'ticketwave-booking' with 7 classes
+[INFO] All coverage checks have been met.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  44.492 s
+[INFO] Finished at: 2026-03-19T05:49:56-05:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,38 @@
+# Maven/Java build
+/target/
+
+# IDE
+/.idea/
+*.iml
+.classpath
+.project
+.settings/
+
+# OS/logs
+.DS_Store
+Thumbs.db
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+# Local env files
+.env
+.env.*
+
+# Java temp/archives
+*.tmp
+*.bak
+*.swp
+
+# Local scratch/testing artifacts
+80
+ctrl-test.txt
+focused-tests.txt
+full-test.txt
+test-out.txt
+verify-out.txt
+build.log
+build2.log
+build-final.log
+build-seed.log
+mvn-coverage.log
